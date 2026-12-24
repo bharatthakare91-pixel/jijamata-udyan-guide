@@ -1,1 +1,192 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#174d38">
+<title>Jijamata Udyan Guide</title>
+
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f7f3;
+  color: #183c2c;
+}
+header {
+  background: #174d38;
+  color: white;
+  padding: 25px 18px;
+  text-align: center;
+}
+header h1 { font-size: 25px; margin: 8px 0; }
+header p { margin: 5px; }
+.lang {
+  background: white;
+  color: #174d38;
+  border: 0;
+  padding: 9px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+.container { padding: 16px; }
+.hero {
+  background: #dcefe2;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 18px;
+}
+.hero h2 { margin-top: 0; }
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.card {
+  background: white;
+  padding: 20px 12px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 2px 8px #00000010;
+}
+.card .emoji { font-size: 34px; }
+.card h3 { font-size: 16px; }
+.card p { font-size: 13px; }
+a.btn {
+  display: inline-block;
+  background: #174d38;
+  color: white;
+  padding: 11px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 8px;
+}
+section { margin-bottom: 22px; }
+footer {
+  background: #174d38;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div style="font-size:40px">🌳</div>
+  <h1>Jijamata Udyan Guide</h1>
+  <p id="subtitle">राणीबाग, मुंबई | Mumbai</p>
+  <button class="lang" onclick="changeLanguage()" id="language">
+    मराठी
+  </button>
+</header>
+
+<main class="container">
+
+  <div class="hero">
+    <h2 id="welcome">Welcome to Jijamata Udyan!</h2>
+    <p id="intro">
+      Explore animals, birds, plants and garden information.
+    </p>
+  </div>
+
+  <section>
+    <h2 id="explore">Explore / माहिती</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="emoji">🐧</div>
+        <h3 id="animal">Animals & Birds</h3>
+        <p id="animalDesc">Explore wildlife information.</p>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🌱</div>
+        <h3 id="plants">Plants & Trees</h3>
+        <p id="plantDesc">Discover garden plants.</p>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🗺️</div>
+        <h3 id="map">Garden Map</h3>
+        <p id="mapDesc">Find the garden location.</p>
+        <a class="btn"
+           href="https://www.google.com/maps/search/?api=1&query=Veermata+Jijabai+Bhosale+Udyan+Byculla+Mumbai"
+           target="_blank" rel="noopener">
+          Open Map
+        </a>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🎟️</div>
+        <h3 id="tickets">Tickets</h3>
+        <p id="ticketDesc">Ticket and visiting information.</p>
+        <a class="btn"
+           href="https://themumbaizoo-ticket.mcgm.gov.in/"
+           target="_blank" rel="noopener">
+          Book Tickets
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="hero">
+    <h2 id="visit">Visitor Information</h2>
+    <p id="address">
+      Address: Byculla East, Mumbai, Maharashtra.
+    </p>
+    <p id="note">
+      Please check official timings and ticket details before visiting.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  Jijamata Udyan Guide<br>
+  Marathi + English Visitor Guide
+</footer>
+
+<script>
+let marathi = false;
+
+function changeLanguage() {
+  marathi = !marathi;
+
+  const translations = {
+    subtitle: ["राणीबाग, मुंबई | Mumbai", "Rani Bagh, Mumbai"],
+    welcome: ["जिजामाता उद्यानात आपले स्वागत आहे!", "Welcome to Jijamata Udyan!"],
+    intro: ["प्राणी, पक्षी, झाडे आणि उद्यानाची माहिती जाणून घ्या.", "Explore animals, birds, plants and garden information."],
+    explore: ["माहिती शोधा", "Explore"],
+    animal: ["प्राणी आणि पक्षी", "Animals & Birds"],
+    animalDesc: ["वन्यजीवांची माहिती पाहा.", "Explore wildlife information."],
+    plants: ["झाडे आणि वनस्पती", "Plants & Trees"],
+    plantDesc: ["उद्यानातील वनस्पती जाणून घ्या.", "Discover garden plants."],
+    map: ["उद्यानाचा नकाशा", "Garden Map"],
+    mapDesc: ["उद्यानाचे लोकेशन शोधा.", "Find the garden location."],
+    tickets: ["तिकीट माहिती", "Tickets"],
+    ticketDesc: ["तिकीट आणि भेटीची माहिती.", "Ticket and visiting information."],
+    visit: ["पर्यटकांसाठी माहिती", "Visitor Information"],
+    address: ["पत्ता: भायखळा पूर्व, मुंबई, महाराष्ट्र.", "Address: Byculla East, Mumbai, Maharashtra."],
+    note: ["भेट देण्यापूर्वी अधिकृत वेळ आणि तिकीट तपासा.", "Please check official timings and ticket details before visiting."]
+  };
+
+  Object.keys(translations).forEach(id => {
+    document.getElementById(id).textContent =
+      translations[id][marathi ? 0 : 1];
+  });
+
+  document.getElementById("language").textContent =
+    marathi ? "English" : "मराठी";
+}
+</script>
+
+</body>
+</html>
